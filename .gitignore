@@ -1,0 +1,25 @@
+/target
+
+# Editor-specific files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# AI / Agent files
+.github
+.github/agents
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Other common temporary files
+*~
+*.bak
+*.log
+
+# env configuration files
+.env
+.env.*
+config.toml
